@@ -51,4 +51,12 @@ You need an LLCDrop account. Access follows your LLCDrop plan and role, and you 
 
 This repository holds the listing for the hosted server. The server's source is not public.
 
+## Network and credentials
+
+The plugin calls one address, `https://api.llcdrop.com/mcp`. It ships no scripts or hooks and needs no API key or environment variable. Sign-in is OAuth in your browser.
+
+## License
+
+The files in this repository are under the [MIT License](LICENSE). The hosted LLCDrop service, its name and its logo are not; use of the service is governed by the [LLCDrop terms](https://llcdrop.com/legal/terms).
+
 Published by Cuanto Labs LLC.

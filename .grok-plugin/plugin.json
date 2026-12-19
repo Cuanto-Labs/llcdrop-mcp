@@ -1,0 +1,12 @@
+{
+  "name": "llcdrop",
+  "version": "1.0.0",
+  "description": "Search Florida business filings and property records, and work your LLCDrop leads and lists.",
+  "author": {
+    "name": "LLCDrop",
+    "url": "https://llcdrop.com"
+  },
+  "homepage": "https://llcdrop.com",
+  "repository": "https://github.com/Cuanto-Labs/llcdrop-mcp",
+  "license": "MIT"
+}

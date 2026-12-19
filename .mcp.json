@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "llcdrop": {
+      "type": "http",
+      "url": "https://api.llcdrop.com/mcp"
+    }
+  }
+}
